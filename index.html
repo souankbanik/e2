@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E2 Events | Experiences That Stay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap');
+        
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fcfcfc; color: #111111; }
+        .serif-heading { font-family: 'Playfair Display', serif; }
+        
+        /* Premium Brand Colors */
+        .bg-brand-dark { background-color: #07090e; }
+        .bg-brand-card { background-color: #f8f9fa; }
+        .text-brand-gold { color: #c5a880; }
+        .bg-brand-gold { background-color: #c5a880; }
+        .border-brand-gold { border-color: #c5a880; }
+        
+        /* Hero Section Slider Layout */
+        .hero-slide { display: none; opacity: 0; transition: opacity 1s ease-in-out; }
+        .hero-slide.active { display: block; opacity: 1; }
+        
+        /* Ultra-fine luxury lines */
+        .fine-line { border-color: rgba(197, 168, 128, 0.15); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="bg-brand-dark/95 text-white px-6 lg:px-16 py-5 flex justify-between items-center fixed w-full z-50 backdrop-blur-md border-b border-white/5">
+        <div class="flex flex-col">
+            <span class="text-2xl font-bold tracking-widest text-brand-gold serif-heading">E2</span>
+            <span class="text-[9px] tracking-[0.3em] uppercase opacity-60 -mt-1">Events</span>
+        </div>
+        <div class="hidden lg:flex space-x-10 text-xs tracking-[0.2em] uppercase font-medium opacity-80">
+            <a href="#" class="text-brand-gold">Home</a>
+            <a href="#" class="hover:text-brand-gold transition">About Us</a>
+            <a href="#" class="hover:text-brand-gold transition">Services</a>
+            <a href="#" class="hover:text-brand-gold transition">Portfolio</a>
+            <a href="#" class="hover:text-brand-gold transition">Gallery</a>
+            <a href="#" class="hover:text-brand-gold transition">Blog</a>
+            <a href="#" class="hover:text-brand-gold transition">Contact</a>
+        </div>
+        <div>
+            <a href="#contact" class="border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-black transition px-6 py-2.5 text-xs font-semibold tracking-widest uppercase">
+                Enquire Now
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative h-screen bg-brand-dark text-white overflow-hidden flex items-center">
+        
+        <div class="hero-slide active absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(to top, #07090e 10%, rgba(7,9,14,0.4)), url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=1600');"></div>
+        <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(to top, #07090e 10%, rgba(7,9,14,0.4)), url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&q=80&w=1600');"></div>
+        <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(to top, #07090e 10%, rgba(7,9,14,0.4)), url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1600');"></div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-16 z-10 w-full pt-20">
+            <div class="flex items-center space-x-3 mb-4">
+                <span class="text-[11px] uppercase tracking-[0.4em] text-brand-gold font-semibold">We Plan. You Celebrate.</span>
+                <div class="w-12 h-[1px] bg-brand-gold"></div>
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl serif-heading mb-6 tracking-wide leading-[1.1]">
+                Extraordinary <br>Events. <br>Impeccable <br><span class="text-brand-gold">Memories.</span>
+            </h1>
+            <p class="text-sm max-w-md opacity-70 tracking-wide font-light leading-relaxed mb-10">
+                Weddings, Corporate Events, Celebrations & Concerts – crafted with creativity, executed with perfection.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <button class="bg-brand-gold text-black px-8 py-4 text-xs font-bold tracking-widest uppercase hover:bg-amber-600 transition">
+                    Explore Services
+                </button>
+                <button class="border border-white/20 hover:border-white text-white px-8 py-4 text-xs font-bold tracking-widest uppercase transition flex items-center space-x-2">
+                    <span>Watch Showreel</span>
+                    <span class="text-xs">▶</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="absolute right-8 top-1/2 -translate-y-1/2 hidden xl:flex flex-col items-center space-y-6 z-20">
+            <span class="text-[10px] tracking-[0.3em] uppercase text-white/40 rotate-90 origin-center my-8">Follow Us</span>
+            <div class="w-[1px] h-16 bg-white/20"></div>
+            <a href="#" class="text-white/60 hover:text-brand-gold text-sm">📸</a>
+            <a href="#" class="text-white/60 hover:text-brand-gold text-sm">👍</a>
+            <a href="#" class="text-white/60 hover:text-brand-gold text-sm">🎥</a>
+        </div>
+    </header>
+
+    <section class="py-24 max-w-7xl mx-auto px-6 lg:px-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-16">
+            <div class="lg:col-span-7">
+                <div class="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2">What We Do</div>
+                <h2 class="text-4xl lg:text-5xl serif-heading tracking-wide text-gray-900">Events of Every Kind,<br>Memories for a Lifetime.</h2>
+            </div>
+            <div class="lg:col-span-5 text-gray-500 text-sm font-light leading-relaxed lg:pl-8">
+                From intimate weddings to high-energy concerts, corporate galas to private celebrations – we bring your vision to life with passion and precision.
+                <div class="mt-4">
+                    <a href="#" class="text-brand-gold text-xs uppercase font-bold tracking-widest border-b border-brand-gold/30 pb-1 hover:border-brand-gold transition">View All Services</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-brand-card border border-gray-100 group hover:shadow-2xl transition duration-300">
+                <div class="overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1519225495810-7512c696505a?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Weddings">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xs tracking-[0.2em] font-bold uppercase mb-2">Weddings</h3>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-4">Beautifully planned weddings that reflect your unique love story.</p>
+                    <a href="#" class="text-[11px] font-bold tracking-widest uppercase text-brand-gold group-hover:text-black transition">Explore &rarr;</a>
+                </div>
+            </div>
+            <div class="bg-brand-card border border-gray-100 group hover:shadow-2xl transition duration-300">
+                <div class="overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Corporate">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xs tracking-[0.2em] font-bold uppercase mb-2">Corporate Events</h3>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-4">Professional environments designed to inspire, engage, and deliver results.</p>
+                    <a href="#" class="text-[11px] font-bold tracking-widest uppercase text-brand-gold group-hover:text-black transition">Explore &rarr;</a>
+                </div>
+            </div>
+            <div class="bg-brand-card border border-gray-100 group hover:shadow-2xl transition duration-300">
+                <div class="overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Celebrations">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xs tracking-[0.2em] font-bold uppercase mb-2">Celebrations</h3>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-4">Birthdays, anniversaries, and private milestones made completely extraordinary.</p>
+                    <a href="#" class="text-[11px] font-bold tracking-widest uppercase text-brand-gold group-hover:text-black transition">Explore &rarr;</a>
+                </div>
+            </div>
+            <div class="bg-brand-card border border-gray-100 group hover:shadow-2xl transition duration-300">
+                <div class="overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Concerts">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xs tracking-[0.2em] font-bold uppercase mb-2">Concerts & Shows</h3>
+                    <p class="text-gray-500 text-xs font-light leading-relaxed mb-4">High-energy stage productions and live showcases leaving a lasting impact.</p>
+                    <a href="#" class="text-[11px] font-bold tracking-widest uppercase text-brand-gold group-hover:text-black transition">Explore &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-brand-dark text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-16">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <div class="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2">Our Work</div>
+                    <h2 class="text-4xl serif-heading tracking-wide">A Glimpse of Our<br>Unforgettable Events.</h2>
+                </div>
+                <div class="hidden md:flex space-x-6 text-xs tracking-widest uppercase font-medium text-white/60">
+                    <span class="text-brand-gold cursor-pointer">All</span>
+                    <span class="hover:text-white cursor-pointer transition">Weddings</span>
+                    <span class="hover:text-white cursor-pointer transition">Corporate</span>
+                    <span class="hover:text-white cursor-pointer transition">Celebrations</span>
+                    <span class="hover:text-white cursor-pointer transition">Concerts</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-12">
+                <div class="h-64 bg-cover bg-center rounded-sm" style="background-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=400');"></div>
+                <div class="h-64 bg-cover bg-center rounded-sm" style="background-image: url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=400');"></div>
+                <div class="h-64 bg-cover bg-center rounded-sm" style="background-image: url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=400');"></div>
+                <div class="h-64 bg-cover bg-center rounded-sm" style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=400');"></div>
+                <div class="h-64 bg-cover bg-center rounded-sm col-span-2 md:col-span-1" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=400');"></div>
+            </div>
+
+            <div class="text-center">
+                <button class="border border-white/20 hover:border-brand-gold text-xs tracking-widest font-bold uppercase px-8 py-3.5 transition">
+                    View Full Gallery
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 max-w-7xl mx-auto px-6 lg:px-16 bg-white">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-4">
+                <div class="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2">Why Choose Us</div>
+                <h2 class="text-4xl serif-heading tracking-wide mb-6">Creativity. Passion.<br>Perfection.</h2>
+                <p class="text-xs text-gray-500 font-light leading-relaxed mb-8">
+                    At E2 Events, we believe every detail matters. Our experienced master team ensures seamless planning and flawless execution, every single time.
+                </p>
+                <button class="border border-black px-6 py-3 text-[11px] font-bold tracking-widest uppercase hover:bg-black hover:text-white transition">
+                    About Us
+                </button>
+            </div>
+            
+            <div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-center lg:pl-12">
+                <div class="border-l fine-line py-6">
+                    <div class="text-3xl lg:text-4xl font-light serif-heading text-gray-900">500+</div>
+                    <div class="text-[10px] tracking-widest uppercase text-gray-400 mt-2">Events Executed</div>
+                </div>
+                <div class="border-l fine-line py-6">
+                    <div class="text-3xl lg:text-4xl font-light serif-heading text-gray-900">300+</div>
+                    <div class="text-[10px] tracking-widest uppercase text-gray-400 mt-2">Happy Clients</div>
+                </div>
+                <div class="border-l fine-line py-6">
+                    <div class="text-3xl lg:text-4xl font-light serif-heading text-gray-900">10+</div>
+                    <div class="text-[10px] tracking-widest uppercase text-gray-400 mt-2">Years Experience</div>
+                </div>
+                <div class="border-l fine-line py-6">
+                    <div class="text-3xl lg:text-4xl font-light serif-heading text-gray-900">25+</div>
+                    <div class="text-[10px] tracking-widest uppercase text-gray-400 mt-2">Cities Covered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#0f121a] text-white py-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-16">
+            <div class="text-[11px] uppercase tracking-[0.3em] text-brand-gold font-bold mb-2">Testimonials</div>
+            <h2 class="text-4xl serif-heading tracking-wide mb-12">What Our Clients Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-sm">
+                    <span class="text-4xl text-brand-gold serif-heading block mb-4">“</span>
+                    <p class="text-xs text-white/70 italic leading-relaxed mb-6">E2 Events turned our dream wedding into a beautiful reality. Every detail was beyond perfect. Highly recommended!</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-600 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100');"></div>
+                        <div>
+                            <h4 class="text-xs font-bold text-white">Ananya & Raghav</h4>
+                            <p class="text-[10px] text-white/40">Mumbai</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-sm">
+                    <span class="text-4xl text-brand-gold serif-heading block mb-4">“</span>
+                    <p class="text-xs text-white/70 italic leading-relaxed mb-6">Their corporate event planning is top-notch. Professional team, creative ideas and flawless execution!</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-600 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100');"></div>
+                        <div>
+                            <h4 class="text-xs font-bold text-white">Karan Mehta</h4>
+                            <p class="text-[10px] text-white/40">Marketing Head, TechVista</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-sm">
+                    <span class="text-4xl text-brand-gold serif-heading block mb-4">“</span>
+                    <p class="text-xs text-white/70 italic leading-relaxed mb-6">From start to finish, the entire experience was seamless. Our concert was a huge success thanks to E2 Events!</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-600 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100');"></div>
+                        <div>
+                            <h4 class="text-xs font-bold text-white">Neha Shah</h4>
+                            <p class="text-[10px] text-white/40">Artist Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-brand-dark text-white/60 text-xs py-16 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 items-start mb-12">
+            <div class="lg:col-span-3 flex flex-col">
+                <span class="text-3xl font-bold tracking-widest text-brand-gold serif-heading text-white">E2</span>
+                <span class="text-[10px] tracking-[0.3em] uppercase opacity-60 -mt-1 mb-4">Events</span>
+                <span class="text-[10px] tracking-wider text-white/40 italic">Experiences That Stay</span>
+            </div>
+            <div class="lg:col-span-2">
+                <h4 class="text-white text-xs font-bold tracking-widest uppercase mb-4">Quick Links</h4>
+                <ul class="space-y-2.5 font-light text-white/50">
+                    <li><a href="#" class="hover:text-brand-gold transition">Home</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Services</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Portfolio</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="lg:col-span-2">
+                <h4 class="text-white text-xs font-bold tracking-widest uppercase mb-4">Services</h4>
+                <ul class="space-y-2.5 font-light text-white/50">
+                    <li><a href="#" class="hover:text-brand-gold transition">Weddings</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Corporate</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Celebrations</a></li>
+                    <li><a href="#" class="hover:text-brand-gold transition">Concerts & Shows</a></li>
+                </ul>
+            </div>
+            <div class="lg:col-span-2">
+                <h4 class="text-white text-xs font-bold tracking-widest uppercase mb-4">Get In Touch</h4>
+                <ul class="space-y-2.5 font-light text-white/50">
+                    <li>📞 +91 98765 43210</li>
+                    <li>✉️ hello@e2events.com</li>
+                    <li>📍 Mumbai, India</li>
+                </ul>
+            </div>
+            <div class="lg:col-span-3">
+                <h4 class="text-white text-xs font-bold tracking-widest uppercase mb-3">Enquire Now</h4>
+                <p class="text-white/40 font-light mb-4 text-[11px]">Let's plan your next unforgettable event.</p>
+                <button class="w-full bg-brand-gold text-black font-bold uppercase tracking-widest py-3 text-[11px] hover:bg-amber-600 transition">
+                    Enquire Now
+                </button>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-16 border-t border-white/5 pt-6 flex flex-col sm:flex-row justify-between text-[10px] text-white/30">
+            <div>&copy; 2026 E2 Events. All Rights Reserved.</div>
+            <div class="flex space-x-6 mt-2 sm:mt-0">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".hero-slide");
+
+        function cycleHeroSlides() {
+            slides[currentSlide].classList.remove("active");
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add("active");
+        }
+
+        // Cycle background visual assets every 4.5 seconds smoothly
+        setInterval(cycleHeroSlides, 4500);
+    </script>
+</body>
+</html>
